@@ -13,4 +13,12 @@ public class StaticBlock {
 	static {
 		System.out.println("block-3");
 	}
+	static {
+		System.out.println("block-4");
+	}
+
+	static {
+		System.out.println("block-5");
+	}
 }
+
