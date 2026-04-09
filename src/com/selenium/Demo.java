@@ -8,6 +8,7 @@ public class Demo {
 	public void main() {
 		// TODO Auto-generated method stub
 		System.out.println("DEMO");
+		System.out.println("demo1234");
 	}
 
 }
