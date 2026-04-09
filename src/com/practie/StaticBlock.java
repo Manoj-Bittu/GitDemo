@@ -14,7 +14,7 @@ public class StaticBlock {
 		System.out.println("block-3");
 	}
 	static {
-		System.out.println("block-4");
+ 		System.out.println("block-4");
 	}
 
 	static {
